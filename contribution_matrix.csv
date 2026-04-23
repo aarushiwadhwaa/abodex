@@ -1,0 +1,20 @@
+feature,main_contributor,supporting_contributor
+Problem definition and project scoping,Aarushi,Sienna
+UI layout and Streamlit sidebar,Aarushi,Gisele
+Preference form and importance sliders,Aarushi,Sienna
+Interactive folium map (pins + color coding),Sienna,Aarushi
+University and supermarket amenity layers (Overpass API),Sienna,Gisele
+Flatfox API integration,Gisele,Sienna
+Mock CSV dataset and fallback logic,Gisele,Aarushi
+SQLite schema and data layer (data.py),Gisele,Sienna
+Weighted scoring model (model.py),Sienna,Aarushi
+Similar-listings recommender (k-NN),Sienna,Gisele
+Click-driven recommendations,Aarushi,Sienna
+Messaging backend and SQLite tables,Gisele,Aarushi
+Chat UI with bubbles (messaging.py),Aarushi,Gisele
+Inbox and conversation list,Aarushi,Gisele
+Listings tab and match-score cards,Aarushi,Sienna
+README and setup documentation,Sienna,Aarushi
+Contribution matrix and team coordination,Aarushi,Sienna
+Demo video script and recording,Gisele,Aarushi
+Testing and bug fixing,Sienna,Gisele

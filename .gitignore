@@ -1,0 +1,17 @@
+# Ignore the local SQLite database — Streamlit Cloud creates its own
+abodex.db
+
+# Ignore Python's auto-generated cache folder
+__pycache__/
+*.pyc
+
+# Ignore virtual environment folders
+.venv/
+venv/
+env/
+
+# Ignore editor / OS junk files
+.DS_Store
+.idea/
+.vscode/
+*.swp

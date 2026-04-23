@@ -1,0 +1,23 @@
+title,city,price,currency,size_m2,furnished,private_bathroom,lift,flatmates_count,flatmates_gender,latitude,longitude,available_from,available_to,listing_url,contact_id
+Sunny Room near Humboldt,Berlin,750,EUR,18,True,True,False,2,female,52.5192,13.3936,2026-02-01,2026-06-30,,landlord_berlin_1
+Modern Studio Kreuzberg,Berlin,1100,EUR,26,True,True,True,0,none,52.4975,13.3884,2026-01-15,2026-07-31,,landlord_berlin_2
+Shared Flat Prenzlauer Berg,Berlin,620,EUR,15,True,False,False,3,mixed,52.5420,13.4140,2026-02-15,2026-08-31,,landlord_berlin_3
+Cozy Room TU Berlin,Berlin,800,EUR,17,True,True,False,2,mixed,52.5125,13.3269,2026-02-01,2026-06-30,,landlord_berlin_4
+Bright Studio Chamberí,Madrid,780,EUR,22,True,True,True,0,none,40.4377,-3.7042,2026-02-01,2026-07-31,,landlord_madrid_1
+Shared Apartment Malasaña,Madrid,520,EUR,14,True,False,False,3,female,40.4256,-3.7038,2026-02-15,2026-06-30,,landlord_madrid_2
+Room Near UCM,Madrid,600,EUR,16,True,True,False,2,mixed,40.4469,-3.7281,2026-02-01,2026-07-31,,landlord_madrid_3
+Apartment Eixample,Barcelona,950,EUR,28,True,True,True,1,female,41.3925,2.1649,2026-02-01,2026-06-30,,landlord_barcelona_1
+Shared Flat Gràcia,Barcelona,580,EUR,15,True,False,False,2,mixed,41.4036,2.1552,2026-02-15,2026-07-31,,landlord_barcelona_2
+Studio near UB,Barcelona,820,EUR,20,True,True,True,0,none,41.3869,2.1647,2026-02-01,2026-08-31,,landlord_barcelona_3
+Room near Sorbonne,Paris,1050,EUR,14,True,True,False,1,female,48.8471,2.3445,2026-02-01,2026-06-30,,landlord_paris_1
+Studio Le Marais,Paris,1400,EUR,22,True,True,True,0,none,48.8590,2.3590,2026-02-15,2026-07-31,,landlord_paris_2
+Shared Flat Belleville,Paris,780,EUR,18,True,False,True,2,mixed,48.8722,2.3767,2026-02-01,2026-06-30,,landlord_paris_3
+Room UCL Area,London,1050,GBP,14,True,True,True,2,female,51.5246,-0.1340,2026-02-01,2026-06-30,,landlord_london_1
+Studio Shoreditch,London,1450,GBP,22,True,True,True,0,none,51.5253,-0.0782,2026-02-15,2026-07-31,,landlord_london_2
+Shared Flat Camden,London,850,GBP,16,True,False,False,3,mixed,51.5390,-0.1426,2026-02-01,2026-06-30,,landlord_london_3
+Room near Politecnico,Milan,750,EUR,18,True,True,False,2,mixed,45.4785,9.2272,2026-02-01,2026-07-31,,landlord_milan_1
+Shared Flat Navigli,Milan,620,EUR,15,True,False,True,2,female,45.4500,9.1700,2026-02-15,2026-06-30,,landlord_milan_2
+Room near Sapienza,Rome,680,EUR,17,True,True,False,2,mixed,41.9010,12.5165,2026-02-01,2026-07-31,,landlord_rome_1
+Studio Trastevere,Rome,950,EUR,24,True,True,True,0,none,41.8890,12.4700,2026-02-15,2026-08-31,,landlord_rome_2
+Room Near Uni Sydney,Sydney,1600,AUD,16,True,True,False,2,female,-33.8886,151.1873,2026-02-01,2026-06-30,,landlord_sydney_1
+Shared Flat Newtown,Sydney,1200,AUD,15,True,False,False,3,mixed,-33.8978,151.1794,2026-02-15,2026-07-31,,landlord_sydney_2
